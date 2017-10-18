@@ -14,7 +14,7 @@ Hope to have a set of useful instructions by November 1, 2017
 
 # Sections
 
-* [[Sensor Information|sensor-information]]
+* [[Sensor Information|]]
 * [[Current Sensor Coverage|]]
 * [[Satellite Watchlist|]]
 * [[Sensor Lookangles|]]
@@ -31,4 +31,4 @@ Hope to have a set of useful instructions by November 1, 2017
 * [[Create Missile Attack|]]
 * [[Use Custom Sensor/Telescope|]]
 * [[Settings|]]
-* [[Author Information|author-information]]
+* [[Author Information|]]
