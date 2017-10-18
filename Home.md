@@ -29,6 +29,6 @@ Hope to have a set of useful instructions by November 1, 2017
 * [[Edit Satellites|]]
 * [[Create Launch Nominal|]]
 * [[Create Missile Attack|]]
-* [[Use Custom Sensor/Telescope|]]
+* [Use Custom Sensor/Telescope](Custom-Sensor)
 * [[Settings|]]
 * [[Author Information|]]
