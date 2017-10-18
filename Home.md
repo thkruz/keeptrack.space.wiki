@@ -1,10 +1,6 @@
-# Keeptrack.space
-
 ## Instructions
 
 This will be where the instructions are located going forward.
-
-## Public Instructions
 
 Anyone who uses this is encouraged to add to it. It is much easier for me to better explain how the functions on here work than to create an entire wiki from scratch.
 
